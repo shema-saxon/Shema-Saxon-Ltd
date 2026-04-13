@@ -1,0 +1,1 @@
+# Profile Image Replacement - COMPLETE ✅\n\n- [x] Copied sax.png → frontend-protifolio/src/assets/profile.png (confirmed 31KB)\n- [x] Updated Hero.jsx: src=\"/src/assets/profile.png\"\n\nTo view: In frontend-protifolio/ terminal, run `npm run dev` then open http://localhost:5173/#home\nNew profile image now displays in Hero section.
